@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 **DataBase**
 
-![My Skills](https://skillicons.dev/icons?i=mysql&perline=7)
+![My Skills](https://skillicons.dev/icons?i=mysql,redis&perline=7)
 
 **Tools**
 
