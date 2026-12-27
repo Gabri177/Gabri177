@@ -6,9 +6,11 @@ I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s i
 
 ### Selected projects
 
+[Explore the 42 Madrid collection ↗](https://github.com/Gabri177/42-Madrid)
+
 <p align="center">
   <a href="https://github.com/Gabri177/gforo-backend"><img src="./assets/tide/gforo.svg" width="100%" alt="Gforo · Community forum built with Java 17 and Spring Boot" /></a><br />
-  <a href="https://github.com/Gabri177/WebServ"><img src="./assets/tide/webserv.svg" width="50%" alt="WebServ · HTTP server in C++" /></a><a href="https://github.com/Gabri177/Cub3D"><img src="./assets/tide/cub3d.svg" width="50%" alt="Cub3D · A 3D raycasting engine in C" /></a><br />
+  <a href="https://github.com/Gabri177/42-Madrid/tree/main/network/WebServ"><img src="./assets/tide/webserv.svg" width="50%" alt="WebServ · HTTP server in C++" /></a><a href="https://github.com/Gabri177/42-Madrid/tree/main/graphics/Cub3D"><img src="./assets/tide/cub3d.svg" width="50%" alt="Cub3D · A 3D raycasting engine in C" /></a><br />
   <a href="https://github.com/Gabri177/Sec"><img src="./assets/tide/sec.svg" width="50%" alt="Sec · Security labs in Java and Python" /></a><a href="https://github.com/Gabri177/healthReportHelper"><img src="./assets/tide/health.svg" width="50%" alt="Health AI · 滴析 · A lab report reader in TypeScript" /></a>
 </p>
 
@@ -17,10 +19,10 @@ I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s i
 
 <img src="./assets/tide/request.svg" width="100%" alt="Accept the connection, read the bytes, parse the request and send a response." />
 
-1. [Accept a connection](https://github.com/Gabri177/WebServ/blob/dev/src/Server.cpp#L59-L187) in the event loop. On macOS we use <code>kqueue</code> and on Linux we use <code>epoll</code>.
-2. [Read the socket](https://github.com/Gabri177/WebServ/blob/dev/src/RequestHandler.cpp#L21-L46) and collect the incoming bytes in a buffer.
-3. [Parse the request](https://github.com/Gabri177/WebServ/blob/dev/src/HttpRequest.cpp#L22-L68) into a method, a URL and headers.
-4. [Handle GET](https://github.com/Gabri177/WebServ/blob/dev/src/HttpResponse.cpp#L194-L319), then [send the response](https://github.com/Gabri177/WebServ/blob/dev/src/RequestHandler.cpp#L66-L76) back to the client.
+1. [Accept a connection](https://github.com/Gabri177/42-Madrid/blob/main/network/WebServ/src/Server.cpp#L59-L187) in the event loop. On macOS we use <code>kqueue</code> and on Linux we use <code>epoll</code>.
+2. [Read the socket](https://github.com/Gabri177/42-Madrid/blob/main/network/WebServ/src/RequestHandler.cpp#L21-L46) and collect the incoming bytes in a buffer.
+3. [Parse the request](https://github.com/Gabri177/42-Madrid/blob/main/network/WebServ/src/HttpRequest.cpp#L22-L68) into a method, a URL and headers.
+4. [Handle GET](https://github.com/Gabri177/42-Madrid/blob/main/network/WebServ/src/HttpResponse.cpp#L194-L319), then [send the response](https://github.com/Gabri177/42-Madrid/blob/main/network/WebServ/src/RequestHandler.cpp#L66-L76) back to the client.
 
 </details>
 
@@ -28,9 +30,9 @@ I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s i
 <summary><strong>More projects &amp; tools</strong></summary>
 
 - [Gforo backend](https://github.com/Gabri177/gforo-backend) · [Next.js frontend](https://github.com/Gabri177/gforo-frontend) · Start threads, run polls and pool community points to open new boards.
-- [Minishell](https://github.com/Gabri177/Minishell) · Parse commands and connect processes with pipes.
-- [Philosopher](https://github.com/Gabri177/Philosopher) · Explore how threads share resources.
-- [Inception](https://github.com/Gabri177/Inception) · Run a multi-service stack with Docker.
+- [Minishell](https://github.com/Gabri177/42-Madrid/tree/main/unix/Minishell) · Parse commands and connect processes with pipes.
+- [Philosopher](https://github.com/Gabri177/42-Madrid/tree/main/unix/Philosopher) · Explore how threads share resources.
+- [Inception](https://github.com/Gabri177/42-Madrid/tree/main/network/Inception) · Run a multi-service stack with Docker.
 
 | Area | Tools I use |
 | --- | --- |
