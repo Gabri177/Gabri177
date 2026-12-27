@@ -1,4 +1,4 @@
-<img src="./assets/ocean.svg" width="100%" alt="Gao · Software developer at 42 Madrid · @Gabri177" />
+<img src="./assets/tide/ocean.svg" width="100%" alt="Gao · Software developer at 42 Madrid · @Gabri177" />
 
 I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s in epidemiology. Now I build software, from a C++ web server to a tool that explains lab reports in plain language.
 
@@ -7,16 +7,14 @@ I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s i
 ### Selected projects
 
 <p align="center">
-  <a href="https://github.com/Gabri177/WebServ"><img src="./assets/webserv.svg" width="49%" alt="WebServ · HTTP server in C++" /></a>
-  <a href="https://github.com/Gabri177/Cub3D"><img src="./assets/cub3d.svg" width="49%" alt="Cub3D · A 3D raycasting engine in C" /></a><br />
-  <a href="https://github.com/Gabri177/Sec"><img src="./assets/sec.svg" width="49%" alt="Sec · Security labs in Java and Python" /></a>
-  <a href="https://github.com/Gabri177/healthReportHelper"><img src="./assets/health.svg" width="49%" alt="Health AI · 滴析 · A lab report reader in TypeScript" /></a>
+  <a href="https://github.com/Gabri177/WebServ"><img src="./assets/tide/webserv.svg" width="50%" alt="WebServ · HTTP server in C++" /></a><a href="https://github.com/Gabri177/Cub3D"><img src="./assets/tide/cub3d.svg" width="50%" alt="Cub3D · A 3D raycasting engine in C" /></a><br />
+  <a href="https://github.com/Gabri177/Sec"><img src="./assets/tide/sec.svg" width="50%" alt="Sec · Security labs in Java and Python" /></a><a href="https://github.com/Gabri177/healthReportHelper"><img src="./assets/tide/health.svg" width="50%" alt="Health AI · 滴析 · A lab report reader in TypeScript" /></a>
 </p>
 
 <details>
 <summary><strong>Follow a GET request through WebServ</strong> · C++ source tour</summary>
 
-<img src="./assets/request.svg" width="100%" alt="Accept the connection, read the bytes, parse the request and send a response." />
+<img src="./assets/tide/request.svg" width="100%" alt="Accept the connection, read the bytes, parse the request and send a response." />
 
 1. [Accept a connection](https://github.com/Gabri177/WebServ/blob/dev/src/Server.cpp#L59-L187) in the event loop. On macOS we use <code>kqueue</code> and on Linux we use <code>epoll</code>.
 2. [Read the socket](https://github.com/Gabri177/WebServ/blob/dev/src/RequestHandler.cpp#L21-L46) and collect the incoming bytes in a buffer.
