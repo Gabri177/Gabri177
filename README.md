@@ -7,6 +7,7 @@ I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s i
 ### Selected projects
 
 <p align="center">
+  <a href="https://github.com/Gabri177/gforo-backend"><img src="./assets/tide/gforo.svg" width="100%" alt="Gforo · Community forum built with Java 17 and Spring Boot" /></a><br />
   <a href="https://github.com/Gabri177/WebServ"><img src="./assets/tide/webserv.svg" width="50%" alt="WebServ · HTTP server in C++" /></a><a href="https://github.com/Gabri177/Cub3D"><img src="./assets/tide/cub3d.svg" width="50%" alt="Cub3D · A 3D raycasting engine in C" /></a><br />
   <a href="https://github.com/Gabri177/Sec"><img src="./assets/tide/sec.svg" width="50%" alt="Sec · Security labs in Java and Python" /></a><a href="https://github.com/Gabri177/healthReportHelper"><img src="./assets/tide/health.svg" width="50%" alt="Health AI · 滴析 · A lab report reader in TypeScript" /></a>
 </p>
@@ -26,6 +27,7 @@ I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s i
 <details>
 <summary><strong>More projects &amp; tools</strong></summary>
 
+- [Gforo backend](https://github.com/Gabri177/gforo-backend) · [Next.js frontend](https://github.com/Gabri177/gforo-frontend) · Start threads, run polls and pool community points to open new boards.
 - [Minishell](https://github.com/Gabri177/Minishell) · Parse commands and connect processes with pipes.
 - [Philosopher](https://github.com/Gabri177/Philosopher) · Explore how threads share resources.
 - [Inception](https://github.com/Gabri177/Inception) · Run a multi-service stack with Docker.
