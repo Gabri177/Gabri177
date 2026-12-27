@@ -1,58 +1,60 @@
-### Hi there 👋, I am Gao😁
-<!--
-**rusty-sj/rusty-sj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
+<img src="./assets/ocean.svg" width="100%" alt="Gao · Software developer at 42 Madrid · @Gabri177" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- 🤔 I’m looking for help with Statistics
-- 👯 I’m looking to collaborate on ...
--->
+I came to **42 Madrid** with a bachelor’s in bioengineering and a master’s in epidemiology. Now I build software, from a C++ web server to a tool that explains lab reports in plain language.
 
-**Languages** 
+[Repositories](https://github.com/Gabri177?tab=repositories) · [Activity](https://github.com/Gabri177#js-contribution-activity) · [LinkedIn](https://www.linkedin.com/in/yuhong-gao-/) · [Email](mailto:gabrillo177@gmail.com)
 
-![My Skills](https://skillicons.dev/icons?i=java,js,html,css,c,cpp,python&perline=8)
+### Selected projects
 
-**Framework**
+<p align="center">
+  <a href="https://github.com/Gabri177/WebServ"><img src="./assets/webserv.svg" width="49%" alt="WebServ · HTTP server in C++" /></a>
+  <a href="https://github.com/Gabri177/Cub3D"><img src="./assets/cub3d.svg" width="49%" alt="Cub3D · A 3D raycasting engine in C" /></a><br />
+  <a href="https://github.com/Gabri177/Sec"><img src="./assets/sec.svg" width="49%" alt="Sec · Security labs in Java and Python" /></a>
+  <a href="https://github.com/Gabri177/healthReportHelper"><img src="./assets/health.svg" width="49%" alt="Health AI · 滴析 · A lab report reader in TypeScript" /></a>
+</p>
 
-![My Skills](https://skillicons.dev/icons?i=spring,vue,windicss&perline=7)
+<details>
+<summary><strong>Follow a GET request through WebServ</strong> · C++ source tour</summary>
 
-**DataBase**
+<img src="./assets/request.svg" width="100%" alt="Accept the connection, read the bytes, parse the request and send a response." />
 
-![My Skills](https://skillicons.dev/icons?i=mysql,redis&perline=7)
+1. [Accept a connection](https://github.com/Gabri177/WebServ/blob/dev/src/Server.cpp#L59-L187) in the event loop. On macOS we use <code>kqueue</code> and on Linux we use <code>epoll</code>.
+2. [Read the socket](https://github.com/Gabri177/WebServ/blob/dev/src/RequestHandler.cpp#L21-L46) and collect the incoming bytes in a buffer.
+3. [Parse the request](https://github.com/Gabri177/WebServ/blob/dev/src/HttpRequest.cpp#L22-L68) into a method, a URL and headers.
+4. [Handle GET](https://github.com/Gabri177/WebServ/blob/dev/src/HttpResponse.cpp#L194-L319), then [send the response](https://github.com/Gabri177/WebServ/blob/dev/src/RequestHandler.cpp#L66-L76) back to the client.
 
-**Tools**
+</details>
 
-![My Skills](https://skillicons.dev/icons?i=docker,vite,git,bash,vim,md&perline=7)
+<details>
+<summary><strong>More projects &amp; tools</strong></summary>
 
-**TestTools**
+- [Minishell](https://github.com/Gabri177/Minishell) · Parse commands and connect processes with pipes.
+- [Philosopher](https://github.com/Gabri177/Philosopher) · Explore how threads share resources.
+- [Inception](https://github.com/Gabri177/Inception) · Run a multi-service stack with Docker.
 
-![My Skills](https://skillicons.dev/icons?i=postman&perline=7)
+| Area | Tools I use |
+| --- | --- |
+| Systems | C, C++, Bash |
+| Web | Java, Spring, JavaScript, TypeScript, Vue, HTML, CSS, Windi CSS |
+| Data | Python, MySQL, Redis |
+| Workflow | Git, Docker, Vite, Postman, Vim, VS Code, IntelliJ IDEA, Markdown |
 
-**IDEAs**
+</details>
 
-![My Skills](https://skillicons.dev/icons?i=vscode,idea&perline=7)
-<!-- Badges -->
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/Gabri177)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/yuhong-gao-/)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:gabrillo177@gmail.com)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Gabri177&label=Profile%20Views&color=0e75b6&style=flat" alt="Gabri177" /> </p>
+<details>
+<summary><strong>中文</strong> · 关于我</summary>
 
-**About me:**
-<!-- Any image aligned to the right. Beware the width -->
-I am a software development student at 42 Madrid, passionate about technology with a proactive approach. I excel in transforming ideas into innovative solutions thanks to an educational methodology based on peer learning and constant practice. I hold a Master's degree in Epidemiology and a Bachelor's degree in Bioengineering.
+你好，我是 Gao。本科读生物工程，硕士读流行病学，后来在马德里 42 学习软件开发。我喜欢顺着数据走一遍，看看浏览器发出的请求如何变成网页，也想让体检报告里的数字更容易读懂。
 
-I have led and collaborated on challenging projects, demonstrating advanced technical skills and the ability to work effectively in a team, always aiming to achieve high-quality results. I am fluent in Spanish and English (both B2), and Chinese as my native language, making me suitable for multicultural and multidisciplinary environments.
+我的母语是中文，英语和西班牙语均为 B2。
 
-## My Github Information 
+</details>
 
-<p align="center">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Gabri177&show_icons=true&locale=en" alt="Gabri177" /></p>
+<details>
+<summary><strong>Español</strong> · Sobre mí</summary>
 
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Gabri177&" alt="Gabri177" /></p>
+Soy Gao. Tras graduarme en Bioingeniería y cursar un máster en Epidemiología, aprendí a programar en 42 Madrid. Me gusta seguir el recorrido de los datos, desde que llega una petición al servidor hasta que aparece una página en el navegador. También me interesa hacer más comprensibles los resultados de los análisis clínicos.
 
+Mi lengua materna es el chino. Tengo un nivel B2 de español y de inglés.
+
+</details>
